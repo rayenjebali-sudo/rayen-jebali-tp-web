@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV et portfolio de Rayen Jebali, étudiant en Business Intelligence Systems.">
+  <title>Rayen Jebali | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil">RJ<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#formation">Formation</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-button" class="small-button" type="button">Mode sombre</button>
+  </header>
+  <main>
+    <section id="accueil" class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="tag">Étudiant en Business Intelligence Systems</p>
+        <h1>Bonjour, je suis <span>Rayen Jebali</span>.</h1>
+        <p>Étudiant à l'ESEN, intéressé par le Cloud Computing, le DevOps, l'automatisation et le développement logiciel. Je construis progressivement mes compétences à travers des cours et des projets pratiques.</p>
+        <a class="button" href="#projets">Voir mes projets</a>
+      </div>
+      <div class="avatar" role="img" aria-label="Initiales RJ">RJ</div>
+    </section>
+    <section id="formation" class="section-wrap">
+      <p class="tag">Mon parcours</p><h2>Formation</h2>
+      <article class="panel"><h3>École Supérieure de l'Économie Numérique (ESEN)</h3><p><strong>Licence en Business Intelligence Systems (BIS)</strong> · 2025–2028 (prévision)</p><p>Formation en informatique, programmation, bases de données et systèmes d'information.</p></article>
+      <article class="panel"><h3>Baccalauréat Sciences de l'informatique</h3><p>Mention Bien</p></article>
+    </section>
+    <section id="competences" class="section-wrap">
+      <p class="tag">Ce que j'apprends</p><h2>Compétences</h2>
+      <div class="skills">
+        <article class="panel"><h3>Programmation & données</h3><p>Python · SQL · HTML · CSS · JavaScript (bases)</p></article>
+        <article class="panel"><h3>Cloud & DevOps</h3><p>Linux · Git · Docker · Kubernetes · CI/CD · Azure · AWS (bases)</p></article>
+        <article class="panel"><h3>Langues</h3><p>Français (B1) · Anglais (B2) · Allemand (A2.1)</p></article>
+      </div>
+    </section>
+    <section id="projets" class="section-wrap">
+      <p class="tag">Travaux pratiques</p><h2>Projets</h2>
+      <div class="skills">
+        <article class="panel"><h3>Projets Cloud & DevOps</h3><p>Pratique de Linux, conteneurisation Docker, Kubernetes et pipelines CI/CD.</p></article>
+        <article class="panel"><h3>Projets académiques</h3><p>Développement web et travaux autour de la programmation et des bases de données.</p></article>
+        <article class="panel"><h3>ESEN Hive Club</h3><p>Participation à des projets et événements étudiants autour de la résolution de problèmes.</p></article>
+      </div>
+    </section>
+    <section id="contact" class="section-wrap">
+      <p class="tag">Restons en contact</p><h2>Contact</h2>
+      <form id="contact-form" class="panel">
+        <label for="name">Nom</label><input id="name" name="name" type="text" required>
+        <label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+        <button class="button" type="submit">Vérifier le formulaire</button>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="contact-note">Remplacez cette note par votre adresse e-mail et vos liens professionnels avant la remise.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 Rayen Jebali · Portfolio personnel</p><button id="top-button" class="small-button" type="button">Retour en haut ↑</button></footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Convertisseur de longueur, masse et température."><title>Convertisseur | Unités</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+  <main class="converter">
+    <p class="eyebrow">OUTIL PRATIQUE</p><h1>Convertisseur<span>.</span></h1><p class="subtitle">Choisissez une catégorie et convertissez vos valeurs.</p>
+    <label for="category">Catégorie</label><select id="category"><option value="length">Longueur</option><option value="mass">Masse</option><option value="temperature">Température</option></select>
+    <label for="value">Valeur à convertir</label><input id="value" type="number" step="any" placeholder="Exemple : 12.5">
+    <div class="unit-row"><div><label for="from-unit">De</label><select id="from-unit"></select></div><button id="swap-button" type="button" aria-label="Inverser les unités">⇄</button><div><label for="to-unit">Vers</label><select id="to-unit"></select></div></div>
+    <button id="convert-button" class="convert-button" type="button">Convertir</button>
+    <section class="result" aria-live="polite"><p>Résultat</p><output id="result">—</output></section>
+    <p id="error-message" class="error" aria-live="polite"></p>
+  </main>
+</body>
+</html>

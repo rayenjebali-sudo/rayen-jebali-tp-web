@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Jardin, restaurant méditerranéen. Découvrez notre carte et réservez une table.">
+  <title>Le Jardin | Restaurant</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#accueil">LE JARDIN<span>.</span></a>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="main-nav"><a href="#accueil">Accueil</a><a href="#carte">Notre carte</a><a href="#apropos">À propos</a><a href="#reservation">Réservation</a></nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero"><div><p class="overline">CUISINE MÉDITERRANÉENNE</p><h1>Le goût des bons moments.</h1><p>Des produits frais, une cuisine généreuse et une ambiance chaleureuse.</p><a class="button" href="#carte">Découvrir la carte</a></div></section>
+    <section id="carte" class="section"><p class="overline">FAIT AVEC PASSION</p><h2>Quelques incontournables</h2>
+      <div class="menu-grid">
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🥗</div><div><h3>Salade méditerranéenne</h3><p>Légumes frais, olives, feta et huile d'olive.</p><strong>18 DT</strong></div></article>
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🍝</div><div><h3>Pâtes du chef</h3><p>Pâtes fraîches, sauce tomate maison et basilic.</p><strong>24 DT</strong></div></article>
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🍗</div><div><h3>Poulet grillé</h3><p>Poulet mariné, légumes rôtis et pommes de terre.</p><strong>29 DT</strong></div></article>
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🍰</div><div><h3>Fondant au chocolat</h3><p>Chocolat fondant et crème légère.</p><strong>12 DT</strong></div></article>
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🍋</div><div><h3>Citronnade maison</h3><p>Citron frais, menthe et eau pétillante.</p><strong>8 DT</strong></div></article>
+        <article class="dish"><div class="dish-icon" aria-hidden="true">🥘</div><div><h3>Plat du jour</h3><p>Une recette différente selon le marché.</p><strong>À partir de 25 DT</strong></div></article>
+      </div>
+    </section>
+    <section id="apropos" class="about"><div class="section"><p class="overline">NOTRE HISTOIRE</p><h2>Simplement bon, naturellement.</h2><p>Le Jardin est un restaurant fictif imaginé autour d'une idée simple : partager une cuisine méditerranéenne préparée avec des ingrédients frais, dans un cadre accueillant.</p></div></section>
+    <section id="reservation" class="section"><p class="overline">VOTRE TABLE VOUS ATTEND</p><h2>Réserver une table</h2>
+      <form id="booking-form" class="booking-form">
+        <label for="guest-name">Nom complet</label><input id="guest-name" name="name" type="text" required minlength="2">
+        <label for="booking-date">Date</label><input id="booking-date" name="date" type="date" required>
+        <label for="people">Nombre de personnes</label><input id="people" name="people" type="number" min="1" max="12" value="2" required>
+        <button class="button" type="submit">Envoyer la demande</button><p id="booking-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><strong>LE JARDIN.</strong><p>Horaires : tous les jours, 12h00–23h00 · Téléphone : +216 XX XXX XXX</p><p>Adresse fictive · Tunisie</p></footer>
+</body>
+</html>

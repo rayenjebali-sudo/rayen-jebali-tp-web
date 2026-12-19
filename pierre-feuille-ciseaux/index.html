@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Jeu pierre feuille ciseaux contre l'ordinateur."><title>Pierre–Feuille–Ciseaux</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+  <main class="game">
+    <p class="eyebrow">À TOI DE JOUER</p><h1>Pierre <span>·</span> Feuille <span>·</span> Ciseaux</h1><p class="subtitle">Choisis ton coup et défie l'ordinateur !</p>
+    <section class="scoreboard"><div><p>TOI</p><strong id="player-score">0</strong></div><div class="versus">VS</div><div><p>ORDINATEUR</p><strong id="computer-score">0</strong></div></section>
+    <h2>Fais ton choix</h2>
+    <div class="choices">
+      <button class="choice" data-choice="pierre" type="button"><span>✊</span>Pierre</button>
+      <button class="choice" data-choice="feuille" type="button"><span>✋</span>Feuille</button>
+      <button class="choice" data-choice="ciseaux" type="button"><span>✌️</span>Ciseaux</button>
+    </div>
+    <section class="round-result" aria-live="polite"><p id="round-message">Le premier à 5 points gagne la partie.</p><p id="round-detail">Fais ton premier choix.</p></section>
+    <button id="reset-button" class="reset" type="button">Rejouer / Réinitialiser</button>
+    <section class="history"><h2>Historique des manches</h2><ol id="history-list"><li>Pas encore de manche jouée.</li></ol></section>
+  </main>
+</body>
+</html>

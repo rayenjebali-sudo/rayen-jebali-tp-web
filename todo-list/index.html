@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Application simple de gestion des tâches."><title>Ma To-Do List</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+  <main class="app">
+    <p class="eyebrow">ORGANISATION PERSONNELLE</p><h1>Ma To-Do List<span>.</span></h1><p class="subtitle">Une petite étape à la fois.</p>
+    <form id="task-form" class="add-form"><label class="visually-hidden" for="task-input">Nouvelle tâche</label><input id="task-input" type="text" placeholder="Ajouter une tâche..." autocomplete="off" maxlength="100"><button type="submit">Ajouter</button></form>
+    <div class="toolbar"><p id="remaining-count" aria-live="polite">0 tâche restante</p><div class="filters"><button class="filter active" data-filter="all" type="button">Toutes</button><button class="filter" data-filter="active" type="button">Actives</button><button class="filter" data-filter="done" type="button">Terminées</button></div></div>
+    <ul id="task-list" class="task-list"></ul><p id="empty-message" class="empty">Aucune tâche pour le moment. Ajoutez-en une !</p>
+    <button id="clear-done" class="clear-button" type="button">Supprimer les tâches terminées</button>
+  </main>
+</body>
+</html>
