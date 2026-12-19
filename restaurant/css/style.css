@@ -1,1 +1,213 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:#23352d;line-height:1.65}.header{height:auto;min-height:75px;padding:15px 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 15px #0000000d}.logo{font-weight:900;letter-spacing:.12em;text-decoration:none;color:#23352d;font-size:1.2rem}.logo span{color:#c17a43}nav{display:flex;gap:25px}nav a{color:#23352d;text-decoration:none}.menu-toggle{display:none;border:0;background:none;font-size:1.6rem}.hero{min-height:520px;padding:90px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#172c24e8,#172c2470),linear-gradient(135deg,#9c704c,#345b43)}.hero>div{max-width:620px}.hero h1{font-family:Georgia,serif;font-size:clamp(3rem,7vw,5.5rem);line-height:1.05;margin:12px 0}.hero p{font-size:1.1rem}.overline{font-size:.78rem;letter-spacing:.18em;font-weight:bold;color:#b87540}.hero .overline{color:#f3c89e}.button{display:inline-block;margin-top:12px;padding:12px 20px;background:#b87540;color:white;text-decoration:none;border:0;border-radius:5px;cursor:pointer;font-weight:bold}.section{width:min(1050px,88%);margin:75px auto}.section h2,.about h2{font: bold clamp(2rem,4vw,3rem) Georgia,serif;margin:5px 0 30px}.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}.dish{display:flex;gap:17px;padding:22px;border:1px solid #e9e6df;border-radius:10px}.dish h3{margin:0}.dish p{color:#718078;margin:5px 0}.dish strong{color:#b87540}.dish-icon{font-size:2.5rem}.about{background:#f4f1e9;padding:5px 0}.about .section{margin:0 auto;padding:65px 0}.booking-form{max-width:600px;padding:28px;background:#f7f7f3;border-radius:12px}.booking-form label{display:block;margin:13px 0 5px;font-weight:bold}.booking-form input{width:100%;padding:12px;border:1px solid #d9ded9;border-radius:5px;font:inherit}footer{text-align:center;padding:35px 15px;background:#23352d;color:white}footer p{color:#d4ded7}@media(max-width:650px){.menu-toggle{display:block}nav{display:none;position:absolute;top:70px;left:0;right:0;padding:20px;background:white;flex-direction:column;gap:15px}nav.open{display:flex}.hero{min-height:440px}.section{margin:55px auto}}
+/* Restaurant website */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #23352d;
+    line-height: 1.6;
+}
+
+.header {
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #23352d;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #c17a43;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #23352d;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 25px;
+}
+
+.hero {
+    min-height: 500px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-color: #345b43;
+}
+
+.hero > div {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.overline {
+    color: #b87540;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero .overline {
+    color: #f3c89e;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background-color: #b87540;
+    color: white;
+    text-decoration: none;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.section {
+    width: 88%;
+    max-width: 1050px;
+    margin: 70px auto;
+}
+
+.section h2,
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.dish {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e9e6df;
+    border-radius: 10px;
+}
+
+.dish h3 {
+    margin-top: 0;
+}
+
+.dish p {
+    color: #718078;
+}
+
+.dish strong {
+    color: #b87540;
+}
+
+.dish-icon {
+    font-size: 38px;
+}
+
+.about {
+    background-color: #f4f1e9;
+    padding: 5px 0;
+}
+
+.about .section {
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.booking-form {
+    max-width: 600px;
+    padding: 25px;
+    background-color: #f7f7f3;
+    border-radius: 12px;
+}
+
+.booking-form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+.booking-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #23352d;
+    color: white;
+}
+
+footer p {
+    color: #d4ded7;
+}
+
+@media (max-width: 650px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        background-color: white;
+        flex-direction: column;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}

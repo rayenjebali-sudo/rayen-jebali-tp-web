@@ -1,1 +1,144 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:35px 15px;display:grid;place-items:center;background:linear-gradient(140deg,#161d3b,#37306e);font-family:Arial,sans-serif;color:#202944}.game{width:min(650px,100%);padding:clamp(22px,5vw,40px);background:#fff;border-radius:22px;text-align:center;box-shadow:0 20px 60px #0003}.eyebrow{font-size:.75rem;letter-spacing:.18em;color:#7167dc;font-weight:bold}.game h1{font-size:clamp(1.8rem,5vw,2.8rem);margin:5px 0}.game h1 span{color:#7167dc}.subtitle{color:#788198}.scoreboard{display:flex;justify-content:center;align-items:center;gap:45px;margin:28px 0;padding:20px;background:#f4f3ff;border-radius:14px}.scoreboard p{font-size:.75rem;letter-spacing:.1em;color:#788198;font-weight:bold}.scoreboard strong{font-size:2.8rem;color:#5549cb}.versus{font-weight:bold;color:#a1a7b6}.game h2{font-size:1.2rem}.choices{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.choice{width:135px;padding:17px 10px;border:1px solid #e3e5f0;border-radius:13px;background:white;color:#202944;font-weight:bold;cursor:pointer;transition:transform .2s,border .2s}.choice:hover{transform:translateY(-4px);border-color:#7167dc}.choice span{display:block;font-size:2.5rem;margin-bottom:7px}.round-result{margin:24px 0;padding:17px;background:#f7f8fc;border-radius:12px}.round-result p{margin:4px}.reset{border:0;border-radius:8px;background:#655bdc;color:white;padding:12px 18px;font-weight:bold;cursor:pointer}.history{text-align:left;margin-top:30px;border-top:1px solid #edf0f5;padding-top:15px}.history h2{text-align:center}.history ol{color:#65708a;padding-left:25px}.history li{padding:4px 0}@media(max-width:420px){.scoreboard{gap:20px}.choice{width:calc(33.33% - 9px);min-width:85px;padding:12px 5px}}
+/* Rock, paper and scissors game */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #25264f;
+    font-family: Arial, sans-serif;
+    color: #202944;
+}
+
+.game {
+    width: 100%;
+    max-width: 650px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #7167dc;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.game h1 {
+    font-size: 38px;
+}
+
+.game h1 span {
+    color: #7167dc;
+}
+
+.subtitle {
+    color: #788198;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 25px 0;
+    padding: 18px;
+    background-color: #f4f3ff;
+    border-radius: 12px;
+}
+
+.scoreboard p {
+    color: #788198;
+    font-size: 13px;
+}
+
+.scoreboard strong {
+    color: #5549cb;
+    font-size: 40px;
+}
+
+.versus {
+    font-weight: bold;
+}
+
+.game h2 {
+    font-size: 20px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.choice {
+    width: 130px;
+    padding: 15px 10px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.choice:hover {
+    background-color: #eeeeff;
+}
+
+.choice span {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 7px;
+}
+
+.round-result {
+    margin: 22px 0;
+    padding: 15px;
+    background-color: #f7f8fc;
+    border-radius: 10px;
+}
+
+.round-result p {
+    margin: 5px;
+}
+
+.reset {
+    padding: 12px 18px;
+    background-color: #655bdc;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.history {
+    text-align: left;
+    margin-top: 25px;
+    border-top: 1px solid #dddddd;
+    padding-top: 15px;
+}
+
+.history h2 {
+    text-align: center;
+}
+
+.history li {
+    padding: 4px 0;
+}
+
+@media (max-width: 450px) {
+    .scoreboard {
+        gap: 15px;
+    }
+
+    .choice {
+        width: 28%;
+    }
+}
