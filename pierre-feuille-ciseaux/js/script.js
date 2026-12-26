@@ -1,4 +1,4 @@
-// Les choix possibles du joueur et de l'ordinateur.
+
 const choices = ["pierre", "feuille", "ciseaux"];
 const emoji = { pierre: "✊", feuille: "✋", ciseaux: "✌️" };
 let playerScore = 0;
@@ -6,7 +6,7 @@ let computerScore = 0;
 let roundNumber = 0;
 let gameFinished = false;
 
-// Détermine le gagnant d'une manche.
+
 function getWinner(player, computer) {
   if (player === computer) return "égalité";
   if (
@@ -17,13 +17,13 @@ function getWinner(player, computer) {
   return "ordinateur";
 }
 
-// Met à jour les scores affichés.
+
 function updateScore() {
   document.getElementById("player-score").textContent = playerScore;
   document.getElementById("computer-score").textContent = computerScore;
 }
 
-// Joue une manche après le clic sur un des trois choix.
+
 function playRound(playerChoice) {
   if (gameFinished) return;
 
@@ -63,14 +63,14 @@ function playRound(playerChoice) {
   }
 }
 
-// Associe un événement à chaque bouton de choix.
+
 document.querySelectorAll(".choice").forEach(function (button) {
   button.addEventListener("click", function () {
     playRound(button.dataset.choice);
   });
 });
 
-// Réinitialise les scores et l'historique.
+
 document.getElementById("reset-button").addEventListener("click", function () {
   playerScore = 0;
   computerScore = 0;
