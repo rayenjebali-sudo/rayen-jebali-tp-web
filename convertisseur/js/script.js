@@ -1,4 +1,4 @@
-// Les unités de longueur et de masse sont converties via une unité de référence.
+
 const units = {
   length: { m: 1, km: 1000, cm: 0.01, mm: 0.001, mile: 1609.344 },
   mass: { kg: 1, g: 0.001, mg: 0.000001, tonne: 1000, lb: 0.45359237 }
@@ -10,7 +10,6 @@ const valueInput = document.getElementById("value");
 const result = document.getElementById("result");
 const errorMessage = document.getElementById("error-message");
 
-// Remplit les listes d'unités selon la catégorie choisie.
 function updateUnits() {
   const selectedCategory = category.value;
   let options;
@@ -43,7 +42,6 @@ function convertTemperature(value, from, to) {
   return celsius + 273.15;
 }
 
-// Effectue la conversion et affiche un résultat arrondi.
 function convert() {
   const value = Number(valueInput.value);
   if (valueInput.value.trim() === "" || !Number.isFinite(value)) {
