@@ -1,4 +1,4 @@
-// Les tâches sont stockées dans le navigateur pour rester présentes après rechargement.
+
 const taskForm = document.getElementById("task-form");
 const taskInput = document.getElementById("task-input");
 const taskList = document.getElementById("task-list");
@@ -7,12 +7,11 @@ const emptyMessage = document.getElementById("empty-message");
 let tasks = JSON.parse(localStorage.getItem("todoTasks")) || [];
 let currentFilter = "all";
 
-// Sauvegarde la liste actuelle dans localStorage.
 function saveTasks() {
   localStorage.setItem("todoTasks", JSON.stringify(tasks));
 }
 
-// Affiche les tâches selon le filtre sélectionné.
+
 function renderTasks() {
   taskList.innerHTML = "";
   const visibleTasks = tasks.filter(function (task) {
@@ -57,7 +56,6 @@ function renderTasks() {
   emptyMessage.hidden = visibleTasks.length !== 0;
 }
 
-// Ajoute une tâche si le champ n'est pas vide.
 taskForm.addEventListener("submit", function (event) {
   event.preventDefault();
   const text = taskInput.value.trim();
@@ -72,7 +70,6 @@ taskForm.addEventListener("submit", function (event) {
   taskInput.focus();
 });
 
-// Change le filtre actif.
 document.querySelectorAll(".filter").forEach(function (button) {
   button.addEventListener("click", function () {
     currentFilter = button.dataset.filter;
@@ -83,7 +80,7 @@ document.querySelectorAll(".filter").forEach(function (button) {
   });
 });
 
-// Supprime toutes les tâches déjà terminées.
+
 document.getElementById("clear-done").addEventListener("click", function () {
   tasks = tasks.filter(function (task) { return !task.completed; });
   saveTasks();
